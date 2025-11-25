@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>New Patient Registration</title>
+    </head>
+    <body>
+        <h1>Patient Registration Form</h1>
+        <h4>Please fill in the details below:</h4>
+        <hr /><hr />
+        <br /><br />
+        
+        <form>
+            <label for="name">Name:</label><input type="text" placeholder="First Name"/></label> 
+            <input type="text" placeholder="Last Name"/>
+            <br /><br /> 
+            <label for="email">email:</label><input type="text" placeholder="myname@example.com" />
+            <br /><br />
+            <label for="gender">Gender:</label> 
+            <select name="gender">
+            <option value="gender">Please select one</option>
+            <option value="female">Female</option>
+            <option value="male">Male</option>
+            </select>
+            <br /><br />
+            <label for="dob">Date of Birth:</label>
+            <input type="date" id="dob" name="dob" min="1900-01-01" max="2025-11-26">
+            <br /><br />    
+            <hr /><hr />   
+
+            <h3>Contact Information</h3> 
+            <label for="Contact Number">Contact Number:</label><input type="text" placeholder="Area Code"/></label>
+            <input type="text" placeholder="Phone Number"/>
+            <br /><br />
+
+            <label for="Address">Address:</label><input type="text" placeholder="Street Address"/></label>
+            <br /><br />
+
+            <input type="text" placeholder="City"/>
+            <input type="text" placeholder="State"/>
+            <input type="text" placeholder="Zip Code"/>
+            <br /><br />
+
+            <label for="country">Country:</label>
+            <select name="country">
+            <option value="country">Please select one</option>
+            <br /><br /> 
+            <hr /><hr />  
+
+            <h3>In case of Emergency</h3>
+            <label for="emergency-contact-name">Contact Name:<input type="text" placeholder="First Name"/></label>
+            <input type="text" placeholder="Last Name"/>        
+            <br /><br />
+            <label for="relationship">Relationship:</label>
+            <br /><br />
+            <label for="emergency-contact-number">Contact Number:</label><input type="text" placeholder="Area Code"/></label>
+            <input type="text" placeholder="Phone Number"/> 
+            <br /><br />
+            <hr /><hr />
+            <p>Taking any medications, currently?</p>
+            <input type="radio" id="Yes" name="medications" value="Yes">
+            <label for="Yes">Yes</label><br>
+            
+            <input type="radio" id="No" name="medications" value="No">
+            <label for="No">No</label><br>
+            <br><br>
+            <p>Do you smoke?</p>
+            <input type="radio" id="Yes" name="smoke" value="Yes">
+            <label for="Yes">Yes</label><br>
+
+            <input type="radio" id="Occasionally" name="smoke" value="Occasionally">
+            <label for="Occasionally">Occasionally</label><br>
+            
+            <input type="radio" id="No" name="smoke" value="No">
+            <label for="No">No</label><br>
+            <br><br>
+            <button type="submit">Submit</button>
+        </form>
+        
+    </body>
+</html>
